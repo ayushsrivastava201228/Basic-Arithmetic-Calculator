@@ -3,4 +3,4 @@ This arithmetic calculator is a simple calculator that allows you to perform cal
 
 # Other
 In order to run this program yourself, copy and paste the code into a Python 3 Graphics program on CodeHS and click run!
-This project was made within CodeHS (Python 3 Graphics - Brython)
+This project was made within CodeHS (Python 3 Graphics - Brython 3.11.1)
